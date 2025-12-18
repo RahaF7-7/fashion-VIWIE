@@ -1,0 +1,14 @@
+.main-btn {
+    border-radius: 66% 34% 76% 24% / 22% 77% 23% 78%;
+    background-color: $maincolor;
+    padding: 1.5rem;
+    color: white;
+    border: none;
+    transition: 0.3s;
+
+    &:hover {
+        scale: 1.1;
+        box-shadow: 1px 3px 4px 2px $background;
+    }
+}
+
